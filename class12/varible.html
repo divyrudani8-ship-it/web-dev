@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variable</title>
+    <style>
+        :root{
+            --primary:rgb(7, 11, 11);
+            --radius:8px;
+            --color: rgb(0, 243, 243);
+            --fonts: sans-serif;
+            --spscing: 10px;
+        }
+        body{ font-family: var(--fonts);
+            
+
+
+        }
+        .card{
+            border: 2px solid var(--primary);
+            padding: var(--spscing);
+            border-radius: var(--radius);
+        }
+    </style>
+</head>
+<body>
+    <button>click me </button>
+    <div class="card">
+        <h2>Card title</h2>
+        <p>this card uses the same variable as the button</p>
+    </div>
+</body>
+</html>
