@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  .bowling-lane {
+  position: relative;
+  width: 200px;
+  height: 400px;
+  background-color: #deb887; /* Wood lane color */
+  margin: 50px auto;
+  overflow: hidden;
+  border: 4px solid #5c4033;
+}
+
+.ball {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  background-color: #1a1a1a;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: rollBall 3s ;
+}
+
+.pins-container {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pin-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.pin {
+  width: 15px;
+  height: 35px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+   border-radius: 50% 40% 30% 30% ;
+  animation: knockPins 3s ;
+}
+
+/* Ball rolling animation */
+@keyframes rollBall {
+  0% {
+    bottom: 20px;
+    transform: translateX(-50%) scale(1);
+  }
+  70% {
+    bottom: 300px;
+    transform: translateX(-50%) scale(0.6);
+  }
+  100% {
+    bottom: 350px;
+    opacity: 0;
+  }
+}
+
+@keyframes knockPins {
+  0%, 70% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  80% {
+    transform: translate(-15px ) rotate(45deg);
+  }
+  100% {
+    transform: translate(0px, 15px) rotate(60deg);
+    opacity: 0.3;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <div class="bowling-lane">
+  <div class="pins-container">
+    <!-- 4 rows of bowling pins -->
+    <div class="pin-row">
+        <div class="pin"></div>
+        <div class="pin"></div>
+        <div class="pin"></div>
+        <div class="pin"></div>
+    </div>
+    <div class="pin-row">
+        <div class="pin"></div>
+        <div class="pin"></div>
+        <div class="pin"></div>
+    </div>
+    <div class="pin-row">
+        <div class="pin"></div>
+        <div class="pin"></div>
+    </div>
+    <div class="pin-row">
+        <div class="pin"></div></div>
+  </div>
+  <div class="ball"></div>
+</div>
+
+
+
+
+</body>
+</html>
