@@ -2,12 +2,12 @@
 // /------------------------------- QESTION------------------------------ ///
 
 let student = {
-    name : "Aarav",
-    age:"20",
-    course:"B Tech CSE",
-    subjects:["DSA","Web Dev","Math"],
-    isEnrolled:true
- 
+    name: "Aarav",
+    age: "20",
+    course: "B Tech CSE",
+    subjects: ["DSA", "Web Dev", "Math"],
+    isEnrolled: true
+
 }
 console.log(student);
 
@@ -26,16 +26,16 @@ let keyholder = "course";
 console.log(student[keyholder]);
 
 // Add a new key graduationYear=2026
-student.graduationYear="2026";
+student.graduationYear = "2026";
 console.log(student.graduationYear);
 
 
 // update inEnoralled to false 
-student.isEnrolled=false;
+student.isEnrolled = false;
 console.log(student.isEnrolled);
 
 // update age to 21
-student.age="21";
+student.age = "21";
 console.log(student.age);
 
 // delete the name key

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>order list</h2>
+    <ul>
+        <li>task 1</li>
+        <li>task 2</li>
+    </ul>
+    <script>
+        // browser--> document object that represent your webpage
+        console.log("document", document);
+        //control the whole page using the document object
+
+        // find the element
+        let ulElem = document.querySelector("ul");
+        // boder
+        //    do the operation
+        ulElem.style.border = "7px solid purple";
+        // step 1: if element is found
+        let h2Elem = document.querySelector("h2");
+        // Step 2:: update the element
+        h2Elem.textContent = "Changed";
+
+
+    </script>
+</body>
+
+</html>
